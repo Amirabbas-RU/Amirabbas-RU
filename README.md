@@ -5,8 +5,8 @@
 <br/>
 
 <div align="center">
-  <a href="https://ixi-wave.vercel.app" target="_blank">
-    <img src="https://img.shields.io/badge/%F0%9F%8C%90_PORTFOLIO-ixi-wave.vercel.app-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
+  <a href="https://ixiflower.ir" target="_blank">
+    <img src="https://img.shields.io/badge/%F0%9F%8C%90_PORTFOLIO-ixiflower.ir-7C3AED?style=for-the-badge&logo=vercel&logoColor=white&labelColor=0D1117" alt="Portfolio" />
   </a>
 </div>
 
@@ -124,7 +124,7 @@
 <br/>
 
 <div align="center">
-  <a href="https://ixi-wave.vercel.app" target="_blank">
+  <a href="https://ixiflower.ir" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="https://github.com/Amirabbas-RU" target="_blank">
